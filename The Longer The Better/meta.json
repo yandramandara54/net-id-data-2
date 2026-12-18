@@ -1,0 +1,28 @@
+{
+  "title": "The Longer The Better",
+  "description": "",
+  "tags": [],
+  "sourceFile": "The Longer The Better.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "The Longer The Better.Indonesian [Original] (forced).srt",
+      "cues": 45,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "The Longer The Better.English.srt",
+      "cues": 1179,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T11:02:00Z"
+}
